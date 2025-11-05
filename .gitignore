@@ -1,0 +1,6 @@
+**/.terraform
+**/.tfplan
+**/.tfdestroy
+**/.terraformrc
+**/backend.tf
+**/terraform.tfvars

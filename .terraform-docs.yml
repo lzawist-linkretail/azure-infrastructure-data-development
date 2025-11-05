@@ -1,0 +1,4 @@
+sections:
+  show:
+    - inputs
+    - requirements
